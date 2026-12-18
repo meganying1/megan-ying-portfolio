@@ -31,7 +31,7 @@
     "summary": "An automated trash compactor that compresses household waste to reduce its volume.",
     "description": "An automated trash compactor that compresses household waste to reduce its volume.",
     "dates": "2024",
-    "featured": true,
+    "featured": false,
     "thumbnail": {
       "src": "/assets/photos/projects/compactor_final.jpg",
       "width": 258,
@@ -47,7 +47,7 @@
     "summary": "An assistive phone mount that reduces the force and dexterity needed for positioning.",
     "description": "An assistive phone mount that reduces the force and dexterity needed for positioning.",
     "dates": "2022",
-    "featured": true,
+    "featured": false,
     "thumbnail": {
       "src": "/assets/photos/projects/tripod_phone1.jpg",
       "width": 458,
@@ -157,7 +157,7 @@
     "summary": "Simulated annealing and reinforcement learning modules for reproducible engineering design research.",
     "description": "Simulated annealing and reinforcement learning modules for reproducible engineering design research.",
     "dates": "2026",
-    "featured": false,
+    "featured": true,
     "thumbnail": {
       "src": "/assets/photos/projects/design-research-ecosystem.svg",
       "width": 1500,
@@ -173,7 +173,7 @@
     "summary": "An evaluation pipeline for benchmarking AI material selection against expert judgment.",
     "description": "An evaluation pipeline for benchmarking AI material selection against expert judgment.",
     "dates": "2024 – 2026",
-    "featured": false,
+    "featured": true,
     "thumbnail": {
       "src": "/assets/photos/projects/material-selection-mae.png",
       "width": 1000,

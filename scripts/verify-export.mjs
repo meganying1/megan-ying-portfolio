@@ -88,8 +88,8 @@ assert.deepEqual(
   [
     ...selected.split("<details")[0].matchAll(/href="\/projects\/([^/]+)\/"/g),
   ].map((match) => match[1]),
-  ["battery-door", "trash-compactor", "tripod-attachment"],
-  "Selected work must contain the three complementary mechanical projects",
+  ["ai-material-selection", "design-research-agents", "battery-door"],
+  "Selected projects must appear in the requested homepage order",
 );
 const experience = homeSections.find(
   (section) => section[1] === "experiences",
@@ -118,12 +118,12 @@ assert.deepEqual(
     (match) => match[1],
   ),
   [
+    "trash-compactor",
+    "tripod-attachment",
     "linkage-system",
     "mobile-robot",
     "truss-structure",
     "well-driller",
-    "design-research-agents",
-    "ai-material-selection",
     "noise-reduction",
     "chinese-checkers",
   ],
