@@ -10,19 +10,27 @@ import { pageMetadata, site } from "@/lib/site";
 export const metadata = pageMetadata(site.name, site.description, "/");
 
 // Homepage relevance order is independent of the case-study pager order.
+const selectedProjectOrder = [
+  "ai-material-selection",
+  "design-research-agents",
+  "battery-door",
+];
 const otherProjectOrder = [
+  "trash-compactor",
+  "tripod-attachment",
   "linkage-system",
   "mobile-robot",
   "truss-structure",
   "well-driller",
-  "design-research-agents",
-  "ai-material-selection",
   "noise-reduction",
   "chinese-checkers",
 ];
 
 export default function HomePage() {
   const featured = projects.filter((project) => project.featured);
+  const selectedProjects = selectedProjectOrder.flatMap((slug) =>
+    featured.filter((project) => project.slug === slug),
+  );
   const more = projects.filter((project) => !project.featured);
   const otherProjects = otherProjectOrder.flatMap((slug) =>
     more.filter((project) => project.slug === slug),
@@ -61,7 +69,7 @@ export default function HomePage() {
         <h2 id="projects-title" className="section-title">
           Selected projects
         </h2>
-        <ProjectList projects={featured} layout="grid" />
+        <ProjectList projects={selectedProjects} layout="grid" />
       </section>
 
       <section
